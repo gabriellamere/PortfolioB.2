@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
-import db from '@/src/Database/db';
-import { verifierSession } from '@/src/Database/securite';
+import db from '../../../src/Database/db';
+import { verifierSession } from '../../../src/Database/securite';
 
 export async function GET() {
   try {
